@@ -15,9 +15,9 @@ It includes both the **mid-term competition project** and the **final project**.
 
 ## 📖 Mid-term Competition: Named Entity Recognition
 
-- Task: Sequence labeling with AAAI-**21** workshop dataset. ** **
-- Approach: Implemented deep learning models **for** NER. ** **
-- Result: 🥇 Achieved **1st place** in the **class** leaderboard. ** **
+- Task: Sequence labeling with AAAI-**21** workshop dataset. 
+- Approach: Implemented deep learning models **for** NER. 
+- Result: 🥇 Achieved **1st place** in the **class** leaderboard. 
 
 Files: 
 
